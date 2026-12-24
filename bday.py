@@ -7,8 +7,8 @@ st.set_page_config(page_title="AYUSHEEEEEE", page_icon="🎂", layout="wide")
 # Edit these two lines to change the birthday person and the note
 NAME = "AYUSHE"
 NOTE = ("May this year bring you big laughs, good health "
-        "and everything you wished for "
-        "Thank you for making me a part of your life."
+        "and everything you wished for. "
+        "Thank you for making me a part of your life. "
         "Enjoy your day and the year ahead. LOVE YOU❤️")
 
 # Full-screen stage
